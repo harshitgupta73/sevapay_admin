@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "53129454525",
+    "project_id": "sevapay-a7038",
+    "storage_bucket": "sevapay-a7038.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53129454525:android:db87a9207e7b63a3f468d4",
+        "android_client_info": {
+          "package_name": "com.example.new_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk1_PEKXPui-8yO_Hu2itVkYfNeV-zJgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53129454525:android:64603c0812bc2b70f468d4",
+        "android_client_info": {
+          "package_name": "com.example.sevapay_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk1_PEKXPui-8yO_Hu2itVkYfNeV-zJgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
